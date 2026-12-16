@@ -7,9 +7,10 @@
 <meta name="description" content="Apex Technologies builds websites, mobile apps, business systems and brands, and helps you with URA TIN registration and online applications across Uganda.">
 <meta property="og:title" content="Apex Technologies">
 <meta property="og:description" content="Websites, apps, design, URA TIN help and online applications in Uganda.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#fff;--alt:#f5f5f7;--ink:#1d1d1f;--mut:#6e6e73;--line:#d2d2d7;--blue:#0071e3;--blue-d:#0062c4;--wa:#25d366;--wa-ink:#06361a;
 --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Inter","Helvetica Neue",Arial,sans-serif}
@@ -21,9 +22,9 @@ a{color:inherit;text-decoration:none}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
 header.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
-.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px;letter-spacing:-.03em}
-.mark{width:28px;height:28px;border-radius:8px;background:var(--ink);display:grid;place-items:center}
-.mark svg{width:16px;height:16px}
+.logo{display:flex;align-items:center;gap:12px;font-family:"Jost","Futura","Century Gothic",var(--font);font-weight:500;font-size:14px;letter-spacing:.24em}
+@media(max-width:520px){.lt{display:none}}
+.mark{width:32px;height:32px;flex:none}
 .links{display:flex;gap:26px;align-items:center;font-size:14px;font-weight:600}
 .links a:hover{color:var(--blue)}
 .pill{background:var(--blue);color:#fff;padding:9px 18px;border-radius:980px;font-weight:700}
@@ -138,6 +139,8 @@ legend{font-weight:700;font-size:15px;margin-bottom:10px}
 .cbox b{display:block;font-size:15px;margin-bottom:6px}
 .cbox span{color:var(--mut);overflow-wrap:anywhere}
 a.cbox:hover{background:#e8e8ed}
+.tag{display:inline-block;align-self:flex-start;font-size:13px;font-weight:700;padding:4px 12px;border-radius:980px;background:rgba(0,0,0,.07);margin-bottom:auto}
+.work a.tile{transition:transform .2s}.work a.tile:hover{transform:translateY(-3px)}
 @media(max-width:860px){
 .bento{grid-template-columns:1fr}.bento .tile{grid-column:auto!important;min-height:0}
 .tool,.about,.steps,.work,.row,.fgrid,.pk,.est,.care,.promise{grid-template-columns:1fr}
@@ -156,8 +159,8 @@ a.cbox:hover{background:#e8e8ed}
 <header class="nav">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Apex Technologies home">
-      <span class="mark"><svg viewBox="0 0 16 16" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 13.5L8 2.5l6 11M4.8 9.5h6.4"/></svg></span>
-      Apex Technologies
+      <svg class="mark" viewBox="0 0 614 614" width="34" height="34" aria-hidden="true"><clipPath id="navc"><circle cx="307" cy="307" r="307"/></clipPath><circle cx="307" cy="307" r="307" fill="#000"/><polygon clip-path="url(#navc)" fill="#fff" points="54,481 207,191 322,422 278,422 207,278 81,515"/><polygon fill="#0570ea" points="244,191 497,191 497,230 267,230"/><rect x="355" y="230" width="43" height="192" fill="#0570ea"/></svg>
+      <span class="lw">APEX <span class="lt">TECHNOLOGIES</span></span>
     </a>
     <nav class="links" aria-label="Main">
       <a href="#services">Services</a>
@@ -343,12 +346,21 @@ a.cbox:hover{background:#e8e8ed}
 <section class="alt" id="work">
   <div class="wrap">
     <h2>Selected work.</h2>
-    <p class="lead">Recent projects delivered for clients.</p>
-    <!-- EDIT: replace the titles and descriptions below with your real projects -->
+    <p class="lead">Products and projects we are building and delivering.</p>
+    <!-- EDIT: update titles, descriptions and links as your projects grow -->
     <div class="work">
-      <div class="tile" style="background:#e8f1fd"><b>Project name</b><span>Website for a retail business</span></div>
-      <div class="tile" style="background:#eaf6ec"><b>Project name</b><span>Mobile app for a local service</span></div>
-      <div class="tile" style="background:#f1eafa"><b>Project name</b><span>Brand identity and logo</span></div>
+      <a class="tile" href="https://driveshare-site.vercel.app/" target="_blank" rel="noopener" style="background:#0F1F16;color:#fff">
+        <span class="tag" style="background:#C7FF2E;color:#0F1F16">Live website</span>
+        <b>DriveShare</b><span style="color:#b9cfc0">Car hire marketplace for Uganda. Self-drive or with a driver, with prices shown in UGX before you book.</span>
+      </a>
+      <a class="tile" href="https://kampalatrendz.vercel.app/" target="_blank" rel="noopener" style="background:#15130F;color:#fff">
+        <span class="tag" style="background:#fff;color:#15130F">In progress</span>
+        <b>KampalaTrendz</b><span style="color:#c9c5bb">Streetwear store for Uganda. Shop clothes, shoes and wristwear, pay by MTN or Airtel Money, with delivery across Kampala and upcountry.</span>
+      </a>
+      <a class="tile" href="#request" style="background:#fff;border:2px dashed var(--line)">
+        <span class="tag">Next</span>
+        <b>Your project</b><span>Tell us what you need and we will plan it with you.</span>
+      </a>
     </div>
   </div>
 </section>
