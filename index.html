@@ -3,151 +3,143 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Apex Technologies | Websites, Apps, Design and URA TIN Help in Uganda</title>
-<meta name="description" content="Apex Technologies builds websites, mobile apps, business systems and brands, and helps you with URA TIN registration and online applications across Uganda.">
+<title>Apex Technologies | Websites, apps and URA TIN help in Uganda</title>
+<meta name="description" content="Apex Technologies builds websites, apps and business systems, designs logos and posters, and helps with URA TIN and other online applications across Uganda.">
 <meta property="og:title" content="Apex Technologies">
-<meta property="og:description" content="Websites, apps, design, URA TIN help and online applications in Uganda.">
+<meta property="og:description" content="Websites, apps, design and URA TIN help in Uganda.">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Jost:wght@400;500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#fff;--alt:#f5f5f7;--ink:#1d1d1f;--mut:#6e6e73;--line:#d2d2d7;--blue:#0071e3;--blue-d:#0062c4;--wa:#25d366;--wa-ink:#06361a;
+:root{--bg:#fff;--alt:#f5f5f7;--ink:#1d1d1f;--mut:#6e6e73;--line:#d2d2d7;--blue:#0570ea;--blue-d:#0459c0;--wa:#25d366;--wa-ink:#06361a;
 --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Inter","Helvetica Neue",Arial,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.5;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:70px;-webkit-text-size-adjust:100%}
+body{font-family:var(--font);background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:8px}
-.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-header.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+section{padding:80px 0}
+.alt{background:var(--alt)}
+h2{font-size:clamp(28px,4vw,42px);font-weight:800;letter-spacing:-.035em;line-height:1.1;margin-bottom:36px}
+
+header.nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.85);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.08)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
 .logo{display:flex;align-items:center;gap:12px;font-family:"Jost","Futura","Century Gothic",var(--font);font-weight:500;font-size:14px;letter-spacing:.24em}
-@media(max-width:520px){.lt{display:none}}
-.mark{width:32px;height:32px;flex:none}
-.links{display:flex;gap:26px;align-items:center;font-size:14px;font-weight:600}
+.mark{width:34px;height:34px;flex:none}
+.links{display:flex;gap:24px;align-items:center;font-size:14px;font-weight:600}
 .links a:hover{color:var(--blue)}
 .pill{background:var(--blue);color:#fff;padding:9px 18px;border-radius:980px;font-weight:700}
 .links a.pill:hover{background:var(--blue-d);color:#fff}
-.hero{padding:120px 0 72px;text-align:center}
-.hero h1{font-size:clamp(46px,9.5vw,104px);line-height:.98;font-weight:900;letter-spacing:-.05em;max-width:940px;margin:0 auto}
-.hero p{font-size:clamp(18px,2.3vw,23px);color:var(--mut);max-width:680px;margin:28px auto 0;font-weight:500;letter-spacing:-.01em}
-.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:38px}
-.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-size:17px;font-weight:700;padding:15px 30px;border-radius:980px;transition:background .2s,transform .15s}
-.btn:active{transform:scale(.97)}
+
+.hero{padding:96px 0 80px}
+.hero h1{font-size:clamp(38px,6.4vw,70px);line-height:1.03;font-weight:800;letter-spacing:-.045em;max-width:760px}
+.hero p{font-size:clamp(18px,2vw,21px);color:var(--mut);max-width:600px;margin-top:22px;font-weight:500}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}
+.btn{display:inline-block;border:0;cursor:pointer;font:inherit;font-size:16px;font-weight:700;padding:14px 26px;border-radius:980px;transition:background .2s}
 .btn.primary{background:var(--blue);color:#fff}.btn.primary:hover{background:var(--blue-d)}
 .btn.ghost{background:var(--alt);color:var(--ink)}.btn.ghost:hover{background:#e8e8ed}
 .btn.wa{background:var(--wa);color:var(--wa-ink)}.btn.wa:hover{background:#1fb858}
-.trust{display:flex;justify-content:center;gap:12px 36px;flex-wrap:wrap;margin-top:56px;color:var(--mut);font-size:15px;font-weight:600}
-.trust span{display:flex;align-items:center;gap:8px}
-.trust i{width:8px;height:8px;border-radius:50%;background:var(--wa);display:inline-block}
-section{padding:104px 0}
-section.alt{background:var(--alt)}
-h2{font-size:clamp(34px,5.6vw,60px);font-weight:900;letter-spacing:-.045em;line-height:1.03;max-width:780px}
-.lead{font-size:20px;color:var(--mut);max-width:640px;margin-top:18px;font-weight:500}
-.bento{display:grid;grid-template-columns:repeat(6,1fr);gap:16px;margin-top:56px}
-.tile{background:var(--alt);border-radius:28px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;min-height:250px}
-.alt .tile{background:#fff}
-.tile.a{grid-column:span 4;background:var(--ink);color:#fff;min-height:300px}
-.tile.b{grid-column:span 2}.tile.c,.tile.d{grid-column:span 3}.tile.e{grid-column:span 2}.tile.f{grid-column:span 4}
-.tile svg{width:34px;height:34px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.tile h3{font-size:26px;font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-top:28px}
-.tile p{margin-top:10px;color:var(--mut);font-size:17px;max-width:460px}
-.tile.a p{color:#a1a1a6}
-.tool{display:grid;grid-template-columns:1fr 1.15fr;gap:56px;align-items:start;margin-top:56px}
-.seg{display:grid;gap:10px}
-.seg button{font:inherit;text-align:left;background:#fff;border:2px solid transparent;border-radius:18px;padding:18px 20px;cursor:pointer;transition:border-color .2s}
-.seg button b{display:block;font-size:19px;font-weight:800;letter-spacing:-.02em}
-.seg button span{color:var(--mut);font-size:15px}
-.seg button[aria-pressed=true]{border-color:var(--blue)}
-.card{background:#fff;border-radius:28px;padding:32px}
-.card h3{font-size:24px;font-weight:800;letter-spacing:-.03em}
-.card ul{list-style:none;margin:20px 0 24px}
-.card li{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line);font-size:17px}
-.card li::before{content:"";flex:none;width:20px;height:20px;margin-top:3px;border-radius:50%;background:var(--blue) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.7 2.7L14 7.8' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
-.fine{color:var(--mut);font-size:14px;margin-top:16px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:56px}
-.step{border-top:2px solid var(--ink);padding-top:20px}
-.step b{font-size:15px;color:var(--blue);font-weight:800}
-.step h3{font-size:24px;font-weight:800;letter-spacing:-.03em;margin:6px 0 8px}
-.step p{color:var(--mut);font-size:17px}
-.work{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
-.work .tile{min-height:220px;justify-content:flex-end}
-.work .tile b{font-size:22px;font-weight:800;letter-spacing:-.02em}
-.work .tile span{color:var(--mut);font-size:15px;margin-top:4px}
-.about{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
-.about p{font-size:20px;color:var(--mut);font-weight:500}.about p+p{margin-top:18px}
-details{border-top:1px solid var(--line);padding:22px 0;max-width:760px}
-details:last-of-type{border-bottom:1px solid var(--line)}
-summary{cursor:pointer;font-size:21px;font-weight:700;letter-spacing:-.02em;list-style:none;display:flex;justify-content:space-between;gap:20px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";font-size:26px;font-weight:500;color:var(--mut);line-height:1}
-details[open] summary::after{content:"\2212"}
-details p{color:var(--mut);margin-top:12px;font-size:17px}
-form{margin-top:48px;max-width:640px;display:grid;gap:18px}
-label{font-weight:700;font-size:15px;display:grid;gap:8px}
-input,select,textarea{font:inherit;font-size:17px;padding:15px 16px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);width:100%}
-textarea{min-height:130px;resize:vertical}
-input:focus,select:focus,textarea:focus{outline:3px solid rgba(0,113,227,.3);border-color:var(--blue)}
-.row{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.actions{display:flex;gap:14px;flex-wrap:wrap}
-.err{color:#c4161c;font-size:15px;font-weight:600;min-height:20px}
-.done{display:none;background:#eaf7ee;border-radius:16px;padding:20px 24px;font-weight:700;font-size:18px;max-width:640px;margin-top:20px}
-.done.show{display:block}
-footer{background:var(--alt);padding:56px 0 40px;font-size:14px;color:var(--mut)}
-.fgrid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px}
-footer b{display:block;color:var(--ink);margin-bottom:10px;font-size:15px}
-footer a{display:block;padding:3px 0}footer a:hover{color:var(--ink)}
-.legal{border-top:1px solid var(--line);margin-top:36px;padding-top:20px;font-size:13px}
-.float{position:fixed;right:18px;bottom:18px;z-index:20;background:var(--wa);color:var(--wa-ink);font-weight:800;padding:14px 22px;border-radius:980px;box-shadow:0 8px 28px rgba(0,0,0,.2)}
-.float:hover{background:#1fb858}
-.tile.g,.tile.h{grid-column:span 3}
-.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:48px}
-.pkg{background:var(--alt);border-radius:28px;padding:32px;display:flex;flex-direction:column}
-.pkg.hl{background:var(--ink);color:#fff}
-.pkg h3{font-size:26px;font-weight:800;letter-spacing:-.03em}
-.pkg .for{color:var(--mut);margin-top:6px;font-size:16px}
-.pkg.hl .for{color:#a1a1a6}
-.pkg ul{list-style:none;margin:24px 0;flex:1}
-.pkg li{padding:10px 0;border-top:1px solid var(--line);font-size:16px}
-.pkg.hl li{border-color:#3a3a3c}
+.open{margin-top:18px;font-size:15px;color:var(--mut);font-weight:500}
+.open i{display:inline-block;width:9px;height:9px;border-radius:50%;background:#b0b0b5;margin-right:8px}
+.open.on i{background:var(--wa)}
+
+.list{display:grid;grid-template-columns:1fr 1fr;gap:0 56px}
+.item{padding:20px 0;border-top:1px solid var(--line)}
+.item h3{font-size:20px;font-weight:700;letter-spacing:-.02em}
+.item p{color:var(--mut);margin-top:4px}
+
+.pk{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.pkg{background:var(--alt);border-radius:16px;padding:28px;display:flex;flex-direction:column}
+.pkg h3{font-size:24px;font-weight:800;letter-spacing:-.03em}
+.pkg .for{color:var(--mut);margin-top:2px}
+.pkg ul{list-style:none;margin:20px 0 24px;flex:1}
+.pkg li{padding:9px 0;border-top:1px solid var(--line)}
 .pkg .btn{text-align:center}
-.pkg.hl .btn.primary{background:#fff;color:var(--ink)}
-.note2{color:var(--mut);margin-top:24px;font-size:15px}
-.est{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:48px}
-.est .card{display:grid;gap:18px;align-content:start}
-fieldset{border:0;display:grid;gap:10px}
-legend{font-weight:700;font-size:15px;margin-bottom:10px}
-.chk{display:flex;gap:10px;align-items:center;font-weight:500;font-size:17px}
-.chk input{width:20px;height:20px;accent-color:var(--blue);padding:0}
-.scope{font-size:36px;font-weight:900;letter-spacing:-.04em;line-height:1.05}
-.care{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:48px}
-.care div{border-top:2px solid var(--ink);padding-top:16px}
-.care h3{font-size:20px;font-weight:800;letter-spacing:-.02em}
-.care p{color:var(--mut);margin-top:6px;font-size:16px}
-.promise{margin-top:16px;background:#fff;border-radius:28px;padding:32px;display:grid;grid-template-columns:1fr 1.2fr;gap:32px;align-items:center}
-.promise h3{font-size:26px;font-weight:800;letter-spacing:-.03em}
-.promise p{color:var(--mut);margin-top:8px;font-size:17px}
-.promise ul{list-style:none}
-.promise li{padding:10px 0;border-top:1px solid var(--line);font-size:17px}
-.promise a{color:var(--blue);font-weight:700}
-.founder{margin-top:28px;background:var(--alt);border-radius:24px;padding:28px}
-.founder b{font-size:20px;font-weight:800;letter-spacing:-.02em;display:block}
-.about .founder p{font-size:17px;margin-top:8px}
-.contact{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}
-.cbox{background:var(--alt);border-radius:20px;padding:20px;display:block;font-size:15px}
-.cbox b{display:block;font-size:15px;margin-bottom:6px}
-.cbox span{color:var(--mut);overflow-wrap:anywhere}
-a.cbox:hover{background:#e8e8ed}
-.tag{display:inline-block;align-self:flex-start;font-size:13px;font-weight:700;padding:4px 12px;border-radius:980px;background:rgba(0,0,0,.07);margin-bottom:auto}
-.work a.tile{transition:transform .2s}.work a.tile:hover{transform:translateY(-3px)}
+.careRow{margin-top:16px;background:var(--alt);border-radius:16px;padding:22px 28px;display:flex;gap:20px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.careRow .btn{background:#fff}
+.careRow b{font-size:18px}
+.careRow span{color:var(--mut);display:block;margin-top:2px}
+
+.est{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.card{background:var(--alt);border-radius:16px;padding:28px}
+.alt .card{background:#fff}
+.est .card{display:grid;gap:16px;align-content:start}
+label{font-weight:600;font-size:15px;display:grid;gap:6px}
+input,select,textarea{font:inherit;font-size:16px;padding:13px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);width:100%}
+textarea{min-height:120px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:3px solid rgba(5,112,234,.3);border-color:var(--blue)}
+fieldset{border:0;display:grid;gap:8px}
+legend{font-weight:600;font-size:15px;margin-bottom:8px}
+.chk{display:flex;gap:10px;align-items:center;font-weight:400;font-size:16px}
+.chk input{width:18px;height:18px;accent-color:var(--blue);padding:0}
+.scope{font-size:32px;font-weight:800;letter-spacing:-.04em;line-height:1.05}
+.fine{color:var(--mut);font-size:14px}
+#esum{list-style:none}
+#esum li{padding:7px 0;border-top:1px solid var(--line)}
+
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tabs button{font:inherit;font-weight:600;font-size:15px;padding:10px 20px;border-radius:980px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.tabs button[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.tin .card h3{font-size:22px;font-weight:800;letter-spacing:-.02em}
+.tin ul{list-style:none;margin:14px 0 22px}
+.tin li{padding:10px 0;border-top:1px solid var(--line)}
+.tin .fine{margin-top:16px}
+.tin .fine a,.faq a{color:var(--blue);font-weight:600}
+
+.work{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+.proj{display:block;background:#fff;border-radius:16px;transition:transform .2s}
+.proj:hover{transform:translateY(-3px)}
+.shot{position:relative;aspect-ratio:2/1;background:#111;border-radius:16px 16px 0 0}
+.shot>img:first-child{width:100%;height:100%;object-fit:cover;object-position:top;display:block;border-radius:16px 16px 0 0}
+.shot .ph{position:absolute;right:16px;bottom:-34px;width:23%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:top;border-radius:10px;border:3px solid #fff;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.pt{padding:22px 24px 26px}
+.pt.pr{padding-right:30%}
+.pt b{font-size:24px;font-weight:800;letter-spacing:-.03em;display:block}
+.pt p{color:var(--mut);margin-top:6px}
+.pt small{display:block;margin-top:12px;font-size:14px;color:var(--mut)}
+.about{max-width:680px}
+.about p{font-size:19px;color:#3a3a3c}
+.about p+p{margin-top:14px}
+
+details{border-top:1px solid var(--line);padding:18px 0;max-width:720px}
+details:last-of-type{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-size:18px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;color:var(--mut);line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--mut);margin-top:10px}
+
+.cgrid{display:grid;grid-template-columns:1fr 1.4fr;gap:56px;align-items:start}
+.cl{display:grid;gap:18px}
+.cl b{display:block;font-size:14px;color:var(--mut);font-weight:600}
+.cl a,.cl span{font-size:18px;font-weight:500;overflow-wrap:anywhere}
+.cl a:hover{color:var(--blue)}
+form{display:grid;gap:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.err{color:#c4161c;font-size:15px;font-weight:600;min-height:18px}
+.done{display:none;background:#eaf7ee;border-radius:12px;padding:16px 20px;font-weight:600;margin-top:14px}
+.done.show{display:block}
+
+footer{padding:28px 0;font-size:14px;color:var(--mut);border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+footer a:hover{color:var(--ink)}
+.float{position:fixed;right:16px;bottom:16px;z-index:20;background:var(--wa);color:var(--wa-ink);font-weight:700;font-size:15px;padding:12px 20px;border-radius:980px;box-shadow:0 6px 20px rgba(0,0,0,.18)}
+
 @media(max-width:860px){
-.bento{grid-template-columns:1fr}.bento .tile{grid-column:auto!important;min-height:0}
-.tool,.about,.steps,.work,.row,.fgrid,.pk,.est,.care,.promise{grid-template-columns:1fr}
-.contact{grid-template-columns:1fr 1fr}
-.tool,.about{gap:28px}.steps{gap:28px}
+.list,.pk,.est,.work,.cgrid,.row{grid-template-columns:1fr}
+.cgrid{gap:36px}
 .links a:not(.pill){display:none}
-.hero{padding:76px 0 48px}section{padding:68px 0}}
+section{padding:60px 0}.hero{padding:64px 0 56px}}
+@media(max-width:520px){
+.nav .wrap{padding:0 16px}
+.logo{font-size:12px;letter-spacing:.14em;gap:8px}
+.mark{width:30px;height:30px}
+.links{gap:0}
+.pill{padding:8px 14px;font-size:13px;white-space:nowrap}
+footer{padding-bottom:84px}}
+@media(max-width:359px){.links{display:none}.logo{font-size:11px;letter-spacing:.1em}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 <script type="application/ld+json">
@@ -159,15 +151,16 @@ a.cbox:hover{background:#e8e8ed}
 <header class="nav">
   <div class="wrap">
     <a class="logo" href="#top" aria-label="Apex Technologies home">
-      <svg class="mark" viewBox="0 0 614 614" width="34" height="34" aria-hidden="true"><clipPath id="navc"><circle cx="307" cy="307" r="307"/></clipPath><circle cx="307" cy="307" r="307" fill="#000"/><polygon clip-path="url(#navc)" fill="#fff" points="54,481 207,191 322,422 278,422 207,278 81,515"/><polygon fill="#0570ea" points="244,191 497,191 497,230 267,230"/><rect x="355" y="230" width="43" height="192" fill="#0570ea"/></svg>
-      <span class="lw">APEX <span class="lt">TECHNOLOGIES</span></span>
+      <svg class="mark" viewBox="0 0 614 614" aria-hidden="true"><clipPath id="navc"><circle cx="307" cy="307" r="307"/></clipPath><circle cx="307" cy="307" r="307" fill="#000"/><polygon clip-path="url(#navc)" fill="#fff" points="54,481 207,191 322,422 278,422 207,278 81,515"/><polygon fill="#0570ea" points="244,191 497,191 497,230 267,230"/><rect x="355" y="230" width="43" height="192" fill="#0570ea"/></svg>
+      <span>APEX <span class="lt">TECHNOLOGIES</span></span>
     </a>
     <nav class="links" aria-label="Main">
       <a href="#services">Services</a>
       <a href="#packages">Packages</a>
-      <a href="#tin">TIN checklist</a>
+      <a href="#tin">TIN</a>
+      <a href="#projects">Projects</a>
       <a href="#contact">Contact</a>
-      <a class="pill" href="#request">Request a Service</a>
+      <a class="pill" href="#contact">Get a quote</a>
     </nav>
   </div>
 </header>
@@ -175,100 +168,69 @@ a.cbox:hover{background:#e8e8ed}
 <main id="top">
 <div class="hero">
   <div class="wrap">
-    <h1>Get online. Get registered. Get going.</h1>
-    <p>Websites, apps, branding and business systems, plus hands-on help with URA TIN registration and online applications, all from one team in Uganda.</p>
+    <h1>Websites, apps and online registrations for businesses in Uganda</h1>
+    <p>We build websites, apps and business systems, design logos and posters, and help with URA TIN and other online applications.</p>
     <div class="cta">
-      <a class="btn primary" href="#request">Request a Service</a>
-      <a class="btn ghost" href="#tin">What do I need for a TIN?</a>
+      <a class="btn wa" href="https://wa.me/256704111333?text=Hello%20Apex%20Technologies%2C%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener">WhatsApp us</a>
+      <a class="btn ghost" href="tel:+256704111333">Call 0704 111 333</a>
     </div>
-    <div class="trust">
-      <span><i></i>Replies on WhatsApp</span>
-      <span><i></i>Clear quotes before we start</span>
-      <span><i></i>Serving clients across Uganda</span>
-    </div>
+    <div class="open" id="open"></div>
   </div>
 </div>
 
 <section class="alt" id="services">
   <div class="wrap">
-    <h2>Everything to launch and run your business online.</h2>
-    <div class="bento">
-      <div class="tile a">
-        <svg viewBox="0 0 34 34"><rect x="3" y="6" width="28" height="19" rx="3"/><path d="M11 30h12M17 25v5"/></svg>
-        <div><h3>Website Design &amp; Development</h3><p>Fast, responsive websites for businesses, schools, clinics and entrepreneurs. Built to look sharp on any phone and bring you customers.</p></div>
-      </div>
-      <div class="tile b">
-        <svg viewBox="0 0 34 34"><circle cx="17" cy="17" r="12"/><path d="M11 20l6-8 6 8z"/></svg>
-        <div><h3>Graphic Design &amp; Branding</h3><p>Logos, cards, flyers, posters and full brand identities.</p></div>
-      </div>
-      <div class="tile c">
-        <svg viewBox="0 0 34 34"><rect x="10" y="3" width="14" height="28" rx="3"/><path d="M15 27h4"/></svg>
-        <div><h3>Mobile &amp; Web Apps</h3><p>Android, iOS and web apps built around your real workflow.</p></div>
-      </div>
-      <div class="tile d">
-        <svg viewBox="0 0 34 34"><path d="M4 8h26M4 17h26M4 26h16"/></svg>
-        <div><h3>Custom Business Systems</h3><p>Inventory, point of sale, school and clinic records, and automation.</p></div>
-      </div>
-      <div class="tile e">
-        <svg viewBox="0 0 34 34"><path d="M8 3h14l6 6v22H8z"/><path d="M22 3v6h6M13 18h10M13 24h10"/></svg>
-        <div><h3>URA TIN Processing</h3><p>Individual and business TIN registration and profile updates.</p></div>
-      </div>
-      <div class="tile f">
-        <svg viewBox="0 0 34 34"><path d="M5 17l8 8L29 9"/></svg>
-        <div><h3>Online Application Assistance</h3><p>Forms, registrations, portal submissions and digital documents done right the first time, so you avoid rejections and wasted trips.</p></div>
-      </div>
-      <div class="tile g">
-        <svg viewBox="0 0 34 34"><path d="M17 4L3 12l14 8 14-8z"/><path d="M8 16v7c0 2 4 5 9 5s9-3 9-5v-7"/></svg>
-        <div><h3>Teachers&rsquo; Registration Help</h3><p>Guided help with online teacher registration, profile updates and the documents these applications need.</p></div>
-      </div>
-      <div class="tile h">
-        <svg viewBox="0 0 34 34"><path d="M4 7h26v16H14l-7 5v-5H4z"/><path d="M10 13h14M10 18h8"/></svg>
-        <div><h3>Mass SMS</h3><p>Send announcements, reminders and promotions to hundreds or thousands of customers, parents or members at once.</p></div>
-      </div>
+    <h2>Services</h2>
+    <div class="list">
+      <div class="item"><h3>Websites</h3><p>Business, school and clinic sites, and online shops.</p></div>
+      <div class="item"><h3>Mobile and web apps</h3><p>Android, iOS and web.</p></div>
+      <div class="item"><h3>Business systems</h3><p>Stock, sales, school and clinic records.</p></div>
+      <div class="item"><h3>Logos and graphic design</h3><p>Logos, business cards, flyers and posters.</p></div>
+      <div class="item"><h3>URA TIN registration</h3><p>Individual, business name and company.</p></div>
+      <div class="item"><h3>Online applications</h3><p>We help you fill in and submit forms on government and company portals.</p></div>
+      <div class="item"><h3>Teachers&rsquo; registration</h3><p>Online registration and profile updates.</p></div>
+      <div class="item"><h3>Bulk SMS</h3><p>Messages to customers, parents or members.</p></div>
     </div>
   </div>
 </section>
 
 <section id="packages">
   <div class="wrap">
-    <h2>Packages built around your goals.</h2>
-    <p class="lead">Every project is quoted after a short conversation, so you only pay for what you actually need.</p>
-    <!-- EDIT: change what is included in each package to match what you deliver -->
+    <h2>Packages</h2>
     <div class="pk">
       <div class="pkg">
-        <h3>Starter</h3><div class="for">For individuals and new businesses</div>
-        <ul><li>Mobile-friendly one-page or small website</li><li>Domain, hosting and SSL setup</li><li>WhatsApp and contact form</li><li>Basic search engine setup</li></ul>
+        <h3>Starter</h3><div class="for">Individuals and new businesses</div>
+        <ul><li>One-page or small website</li><li>Domain, hosting and SSL</li><li>WhatsApp and contact form</li></ul>
         <a class="btn primary" href="https://wa.me/256704111333?text=Hello%20Apex%20Technologies%2C%20I%20would%20like%20a%20quote%20for%20the%20Starter%20package." target="_blank" rel="noopener">Get a quote</a>
       </div>
-      <div class="pkg hl">
-        <h3>Business</h3><div class="for">For growing companies and organizations</div>
-        <ul><li>Multi-page professional website</li><li>Logo and brand basics</li><li>Service pages and Google Business Profile help</li><li>Training so you can update content yourself</li></ul>
+      <div class="pkg">
+        <h3>Business</h3><div class="for">Growing companies and organizations</div>
+        <ul><li>Multi-page website</li><li>Logo and brand basics</li><li>Google Business Profile help</li><li>Training to update it yourself</li></ul>
         <a class="btn primary" href="https://wa.me/256704111333?text=Hello%20Apex%20Technologies%2C%20I%20would%20like%20a%20quote%20for%20the%20Business%20package." target="_blank" rel="noopener">Get a quote</a>
       </div>
       <div class="pkg">
-        <h3>Custom</h3><div class="for">For apps and business systems</div>
-        <ul><li>Mobile, web app or business system</li><li>Admin dashboard and user logins</li><li>Mobile money and card payments</li><li>Support after launch</li></ul>
+        <h3>Custom</h3><div class="for">Apps and business systems</div>
+        <ul><li>Mobile app, web app or system</li><li>Admin dashboard and logins</li><li>Mobile money and card payments</li><li>Support after launch</li></ul>
         <a class="btn primary" href="https://wa.me/256704111333?text=Hello%20Apex%20Technologies%2C%20I%20would%20like%20a%20quote%20for%20a%20Custom%20project." target="_blank" rel="noopener">Get a quote</a>
       </div>
+    </div>
+    <div class="careRow">
+      <div><b>Monthly care plan</b><span>Updates, backups, security checks and support for a site or app you already have.</span></div>
+      <a class="btn ghost"  href="https://wa.me/256704111333?text=Hello%20Apex%20Technologies%2C%20I%20would%20like%20to%20ask%20about%20a%20monthly%20care%20plan." target="_blank" rel="noopener">Ask about it</a>
     </div>
   </div>
 </section>
 
-<section class="alt" id="plan">
+<section class="alt" id="estimate">
   <div class="wrap">
-    <h2>Plan your project in a minute.</h2>
-    <p class="lead">Answer a few quick questions to see the likely size of your project. We send you a tailored quote after we talk.</p>
+    <h2>Estimate your project</h2>
     <div class="est">
       <div class="card">
-        <label>What do you need?
-          <select id="etype">
-            <option>Website</option><option>Mobile app</option><option>Business system</option><option>Branding and design</option>
-          </select>
+        <label>What do you need
+          <select id="etype"><option>Website</option><option>Mobile app</option><option>Business system</option><option>Branding and design</option></select>
         </label>
         <label>Size (pages, screens or items)
-          <select id="esize">
-            <option value="0">Small (1 to 5)</option><option value="1">Medium (6 to 15)</option><option value="2">Large (16 or more)</option>
-          </select>
+          <select id="esize"><option value="0">Small (1 to 5)</option><option value="1">Medium (6 to 15)</option><option value="2">Large (16 or more)</option></select>
         </label>
         <fieldset><legend>Extras</legend>
           <label class="chk"><input type="checkbox" value="Online payments"> Online payments</label>
@@ -279,87 +241,43 @@ a.cbox:hover{background:#e8e8ed}
         </fieldset>
       </div>
       <div class="card">
-        <div class="note2" style="margin:0">Likely project size</div>
         <div class="scope" id="escope"></div>
-        <ul id="esum" style="list-style:none"></ul>
-        <a class="btn wa" id="ewa" href="#" target="_blank" rel="noopener">Request my quote on WhatsApp</a>
-        <p class="fine" style="margin:0">This is a guide, not a price. The final quote depends on your requirements.</p>
+        <ul id="esum"></ul>
+        <a class="btn wa" id="ewa" href="#" target="_blank" rel="noopener">Send this on WhatsApp</a>
+        <p class="fine">A guide only. We give the price after we talk.</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="care">
+<section class="tin" id="tin">
   <div class="wrap">
-    <h2>Keep it running with a monthly care plan.</h2>
-    <p class="lead">A website or app needs looking after. We handle it so you can focus on your business.</p>
-    <div class="care">
-      <div><h3>Updates and small changes</h3><p>New text, photos and pages whenever you need them.</p></div>
-      <div><h3>Backups and security checks</h3><p>Regular backups and checks so problems are caught early.</p></div>
-      <div><h3>Speed and uptime monitoring</h3><p>We watch that your site stays fast and online.</p></div>
-      <div><h3>Priority WhatsApp support</h3><p>Quick answers from the person who built it.</p></div>
+    <h2>URA TIN: what to bring</h2>
+    <div class="tabs" id="seg" role="group" aria-label="Registration type">
+      <button type="button" data-k="ind" aria-pressed="true">Individual</button>
+      <button type="button" data-k="bn" aria-pressed="false">Business name</button>
+      <button type="button" data-k="co" aria-pressed="false">Company</button>
     </div>
-    <div class="cta" style="justify-content:flex-start"><a class="btn primary" href="https://wa.me/256704111333?text=Hello%20Apex%20Technologies%2C%20I%20would%20like%20to%20ask%20about%20a%20monthly%20care%20plan." target="_blank" rel="noopener">Ask about care plans</a></div>
-  </div>
-</section>
-
-<section class="alt" id="tin">
-  <div class="wrap">
-    <h2>Know exactly what you need for a TIN.</h2>
-    <p class="lead">Pick your type of registration to see the documents URA usually asks for. Then send the list to us on WhatsApp and we take it from there.</p>
-    <div class="tool">
-      <div class="seg" id="seg" role="group" aria-label="Registration type">
-        <button type="button" data-k="ind" aria-pressed="true"><b>Individual</b><span>For yourself, as an employee or freelancer</span></button>
-        <button type="button" data-k="bn" aria-pressed="false"><b>Business name</b><span>Sole proprietor trading under a business name</span></button>
-        <button type="button" data-k="co" aria-pressed="false"><b>Company</b><span>Limited company with directors</span></button>
-      </div>
-      <div class="card">
-        <h3 id="ctitle"></h3>
-        <ul id="clist"></ul>
-        <a class="btn wa" id="cwa" href="#" target="_blank" rel="noopener">Send this to us on WhatsApp</a>
-        <p class="fine">Based on URA guidance. Requirements can differ by case, so we confirm them with you before we start.</p>
-      </div>
-    </div>
-    <div class="promise">
-      <div><h3>Your documents stay private.</h3><p>TIN and application help means handling IDs, so we treat them carefully.</p></div>
-      <ul>
-        <li>We use your documents only to complete your application.</li>
-        <li>We share them only with the relevant government portal or office.</li>
-        <li>We never sell them or reuse them for anything else.</li>
-        <li>We delete them when your application is done, or sooner if you ask. <a href="privacy.html">Read our privacy policy</a></li>
-      </ul>
+    <div class="card">
+      <h3 id="ctitle"></h3>
+      <ul id="clist"></ul>
+      <a class="btn wa" id="cwa" href="#" target="_blank" rel="noopener">Send this list on WhatsApp</a>
+      <p class="fine">Based on URA guidance. We confirm what you need before we start. Your documents are used only for your application, shared only with the office or portal that needs them, and deleted when we finish or when you ask. <a href="privacy.html">Privacy policy</a></p>
     </div>
   </div>
 </section>
 
-<section id="how">
+<section class="alt" id="projects">
   <div class="wrap">
-    <h2>How it works.</h2>
-    <div class="steps">
-      <div class="step"><b>Step 1</b><h3>Tell us what you need</h3><p>Send the form or a WhatsApp message with a few details about your project or application.</p></div>
-      <div class="step"><b>Step 2</b><h3>Get a clear quote</h3><p>We reply with the price and timeline up front, so there are no surprises later.</p></div>
-      <div class="step"><b>Step 3</b><h3>We deliver, you approve</h3><p>You review the work, request changes and only sign off when you are happy.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="alt" id="work">
-  <div class="wrap">
-    <h2>Selected work.</h2>
-    <p class="lead">Products and projects we are building and delivering.</p>
-    <!-- EDIT: update titles, descriptions and links as your projects grow -->
+    <h2>Projects</h2>
     <div class="work">
-      <a class="tile" href="https://driveshare-site.vercel.app/" target="_blank" rel="noopener" style="background:#0F1F16;color:#fff">
-        <span class="tag" style="background:#C7FF2E;color:#0F1F16">Live website</span>
-        <b>DriveShare</b><span style="color:#b9cfc0">Car hire marketplace for Uganda. Self-drive or with a driver, with prices shown in UGX before you book.</span>
+      <a class="proj" href="https://driveshare-site.vercel.app/" target="_blank" rel="noopener">
+        <div class="shot"><img src="driveshare-desktop.jpg" width="1100" height="464" loading="lazy" alt="DriveShare home page: Hire a car in Uganda, or put yours to work"></div>
+        <div class="pt"><b>DriveShare</b><p>Car hire in Uganda, self-drive or with a driver, with prices in UGX.</p><small>driveshare-site.vercel.app</small></div>
       </a>
-      <a class="tile" href="https://kampalatrendz.vercel.app/" target="_blank" rel="noopener" style="background:#15130F;color:#fff">
-        <span class="tag" style="background:#fff;color:#15130F">In progress</span>
-        <b>KampalaTrendz</b><span style="color:#c9c5bb">Streetwear store for Uganda. Shop clothes, shoes and wristwear, pay by MTN or Airtel Money, with delivery across Kampala and upcountry.</span>
-      </a>
-      <a class="tile" href="#request" style="background:#fff;border:2px dashed var(--line)">
-        <span class="tag">Next</span>
-        <b>Your project</b><span>Tell us what you need and we will plan it with you.</span>
+      <a class="proj" href="https://kampalatrendz.vercel.app/" target="_blank" rel="noopener">
+        <div class="shot"><img src="kampalatrendz-desktop.jpg" width="1100" height="544" loading="lazy" alt="KampalaTrendz home page on a computer"><img class="ph" src="kampalatrendz-home.jpg" width="540" height="678" loading="lazy" alt="KampalaTrendz on a phone"></div>
+        <div class="pt pr"><b>KampalaTrendz</b><p>Streetwear store with Mobile Money payments and delivery. Still being built.</p><small>kampalatrendz.vercel.app</small></div>
       </a>
     </div>
   </div>
@@ -367,139 +285,143 @@ a.cbox:hover{background:#e8e8ed}
 
 <section id="about">
   <div class="wrap about">
-    <h2>One dependable partner for software and everyday digital tasks.</h2>
-    <div>
-      <p>Many people and growing businesses need more than a developer. They need someone who can design the brand, build the website or system, and guide them through the registrations that make a business official.</p>
-      <p>We keep it simple: honest advice, clear communication and fast turnaround.</p>
-      <div class="founder">
-        <b>Founder &amp; Lead Developer</b>
-        <!-- EDIT: add your name and years of experience here -->
-        <p>Apex Technologies is led by a hands-on developer who designs and builds websites, mobile apps and business systems, and also handles URA and online application work. When you message us, you deal directly with the person doing the work.</p>
-      </div>
-    </div>
+    <h2>About</h2>
+    <p>Apex Technologies is a small, hands-on business. The founder and lead developer builds the websites and apps and handles the URA and application work personally, so when you message us you deal with the person doing the job.</p>
+    <p>We quote before we start, and we tell you if something is not worth doing.</p>
   </div>
 </section>
 
-<section class="alt" id="faq">
+<section class="alt faq" id="faq">
   <div class="wrap">
-    <h2>Common questions.</h2>
-    <div style="margin-top:48px">
-      <details><summary>Does URA charge for a TIN?</summary><p>No. URA issues a TIN free of charge. Our fee covers the time and care we put into preparing and submitting your application correctly, and we tell you the price before we start.</p></details>
-      <details><summary>Are you part of URA?</summary><p>No. Apex Technologies is a private business. We help you prepare and submit your own application through URA's official channels.</p></details>
-      <details><summary>How long does a project take?</summary><p>Most TIN and online application requests are handled quickly once we have your documents. Websites and apps depend on size, and we give you a timeline with your quote.</p></details>
-      <details><summary>How do I pay?</summary><p>We agree payment terms with you in the quote. Larger projects can be split into stages.</p></details>
-      <details><summary>Which areas do you serve?</summary><p>All of Uganda. Most of our work is done online and by phone or WhatsApp, so you do not need to be in Kampala.</p></details>
-      <details><summary>Is it safe to send you my ID and documents?</summary><p>We use them only for your application, share them only with the relevant office or portal, and delete them when the work is done or when you ask. See our <a href="privacy.html" style="color:var(--blue);font-weight:700">privacy policy</a>.</p></details>
-      <details><summary>Can you update my website or app later?</summary><p>Yes. We can maintain, fix and extend anything we build.</p></details>
-    </div>
+    <h2>FAQ</h2>
+    <details><summary>Does URA charge for a TIN?</summary><p>No, URA issues it free. You pay us for preparing and submitting the application correctly, and we give you the price first.</p></details>
+    <details><summary>Are you part of URA?</summary><p>No. We are a private business. We help you prepare and submit your own application through URA&rsquo;s official channels.</p></details>
+    <details><summary>How long does it take?</summary><p>TIN and online applications are usually quick once we have your documents. Websites and apps depend on size, and the quote includes a timeline.</p></details>
+    <details><summary>How do I pay?</summary><p>We agree it in the quote. Bigger projects can be paid in stages.</p></details>
+    <details><summary>Is it safe to send my ID?</summary><p>Yes. We use it only for your application and delete it when we are done or when you ask. See the <a href="privacy.html">privacy policy</a>.</p></details>
   </div>
 </section>
 
-<section id="request">
+<section id="contact">
   <div class="wrap">
-    <h2>Tell us what you need.</h2>
-    <p class="lead">Fill in the form and your request opens in WhatsApp, ready to send. Prefer to talk first? Message us directly.</p>
-    <div class="contact" id="contact">
-      <a class="cbox" href="mailto:apextechnologiesuganda@gmail.com"><b>Email</b><span>apextechnologiesuganda@gmail.com</span></a>
-      <a class="cbox" href="https://wa.me/256704111333" target="_blank" rel="noopener"><b>WhatsApp</b><span>+256 704 111 333</span></a>
-      <div class="cbox"><b>Working hours (EAT)</b><span>Mon to Sat: 8:00am to 8:00pm<br>Sun: 12:00pm to 6:00pm</span></div>
-      <div class="cbox"><b>Areas served</b><span>All of Uganda, online and by phone</span></div>
+    <h2>Contact</h2>
+    <div class="cgrid">
+      <div class="cl">
+        <div><b>WhatsApp</b><a href="https://wa.me/256704111333" target="_blank" rel="noopener">+256 704 111 333</a></div>
+        <div><b>Call</b><a href="tel:+256704111333">0704 111 333</a></div>
+        <div><b>Email</b><a href="mailto:apextechnologiesuganda@gmail.com">apextechnologiesuganda@gmail.com</a></div>
+        <div><b>Hours (East Africa Time)</b><span>Mon to Sat, 8am to 8pm<br>Sun, 12pm to 6pm</span></div>
+        <div><b>Where</b><span>All of Uganda, online</span></div>
+      </div>
+      <div>
+        <form id="reqForm" novalidate>
+          <div class="row">
+            <label>Full name<input id="name" autocomplete="name" required></label>
+            <label>Phone / WhatsApp<input id="phone" type="tel" autocomplete="tel" required></label>
+          </div>
+          <label>Email (optional)<input id="email" type="email" autocomplete="email"></label>
+          <label>Service
+            <select id="service" required>
+              <option value="">Choose a service</option>
+              <option>Website</option>
+              <option>Mobile or web app</option>
+              <option>Business system</option>
+              <option>Logo or graphic design</option>
+              <option>URA TIN registration</option>
+              <option>Online application help</option>
+              <option>Teachers' registration</option>
+              <option>Bulk SMS</option>
+              <option>Monthly care plan</option>
+            </select>
+          </label>
+          <label>Details<textarea id="details" placeholder="What do you need, and by when?"></textarea></label>
+          <div><button class="btn primary" type="submit">Send on WhatsApp</button></div>
+          <p class="err" id="err" role="alert"></p>
+        </form>
+        <div class="done" id="done" role="status">Your message is ready in WhatsApp. Press send there and we will reply.</div>
+      </div>
     </div>
-    <form id="reqForm" novalidate>
-      <div class="row">
-        <label>Full name<input id="name" autocomplete="name" required></label>
-        <label>Phone / WhatsApp<input id="phone" type="tel" autocomplete="tel" required></label>
-      </div>
-      <label>Email (optional)<input id="email" type="email" autocomplete="email"></label>
-      <label>Service needed
-        <select id="service" required>
-          <option value="">Choose a service</option>
-          <option>Graphic Design &amp; Branding</option>
-          <option>Website Design &amp; Development</option>
-          <option>Mobile &amp; Web Applications</option>
-          <option>Custom Business Systems</option>
-          <option>URA TIN Processing</option>
-          <option>Online Application Assistance</option>
-          <option>Teachers' Registration Help</option>
-          <option>Mass SMS</option>
-          <option>Monthly Care Plan</option>
-        </select>
-      </label>
-      <label>Project or application details<textarea id="details" placeholder="Tell us what you need and when you need it."></textarea></label>
-      <div class="actions">
-        <button class="btn primary" type="submit">Send request on WhatsApp</button>
-        <a class="btn wa" href="https://wa.me/256704111333?text=Hello%20Apex%20Technologies%2C%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener">Chat on WhatsApp</a>
-      </div>
-      <p class="err" id="err" role="alert"></p>
-    </form>
-    <div class="done" id="done" role="status">Your request is ready in WhatsApp. Press send there and we will reply soon.</div>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div class="fgrid">
-      <div><b>Apex Technologies</b>Digital solutions and online services in Uganda.</div>
-      <div><b>Services</b><a href="#services">Websites &amp; apps</a><a href="#services">Design &amp; branding</a><a href="#tin">URA TIN help</a></div>
-      <div><b>Contact</b><a href="mailto:apextechnologiesuganda@gmail.com">apextechnologiesuganda@gmail.com</a><a href="https://wa.me/256704111333" target="_blank" rel="noopener">WhatsApp 0704 111 333</a><a href="privacy.html">Privacy policy</a></div>
-    </div>
-    <div class="legal">&copy; <span id="yr">2026</span> Apex Technologies. All rights reserved. Apex Technologies is a private company and is not affiliated with or endorsed by the Uganda Revenue Authority.</div>
+    <span>&copy; <span id="yr">2026</span> Apex Technologies. Not affiliated with the Uganda Revenue Authority.</span>
+    <a href="privacy.html">Privacy policy</a>
   </div>
 </footer>
 
-<a class="float" href="https://wa.me/256704111333?text=Hello%20Apex%20Technologies%2C%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener" aria-label="Chat with Apex Technologies on WhatsApp">WhatsApp us</a>
+<a class="float" href="https://wa.me/256704111333?text=Hello%20Apex%20Technologies%2C%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
 
 <script>
 var WA='256704111333';
 document.getElementById('yr').textContent=new Date().getFullYear();
 
+/* open now, in Uganda time */
+(function(){
+  var el=document.getElementById('open');
+  try{
+    var p=new Intl.DateTimeFormat('en-GB',{timeZone:'Africa/Kampala',weekday:'short',hour:'numeric',minute:'numeric',hourCycle:'h23'}).formatToParts(new Date());
+    var g=function(t){return p.filter(function(x){return x.type===t;})[0].value;};
+    var day=g('weekday'),mins=parseInt(g('hour'),10)*60+parseInt(g('minute'),10);
+    var H={Mon:[8,20],Tue:[8,20],Wed:[8,20],Thu:[8,20],Fri:[8,20],Sat:[8,20],Sun:[12,18]};
+    var next={Mon:'Tue',Tue:'Wed',Wed:'Thu',Thu:'Fri',Fri:'Sat',Sat:'Sun',Sun:'Mon'};
+    var fmt=function(h){return (h>12?h-12:h)+(h>=12?'pm':'am');};
+    var t=H[day],txt,on=false;
+    if(mins>=t[0]*60&&mins<t[1]*60){on=true;txt='Open now, until '+fmt(t[1]);}
+    else if(mins<t[0]*60){txt='Closed now, opens at '+fmt(t[0]);}
+    else{var n=H[next[day]];txt='Closed now, opens tomorrow at '+fmt(n[0]);}
+    el.innerHTML='<i></i>'+txt;
+    if(on)el.className='open on';
+  }catch(e){el.style.display='none';}
+})();
+
+/* TIN list */
 var TIN={
- ind:{t:'Individual TIN',l:['National ID (copy), or any two of: passport, employee ID, NSSF card, voter\u2019s card','An active phone number','An active email address']},
+ ind:{t:'Individual TIN',l:['National ID, or any two of: passport, employee ID, NSSF card, voter\u2019s card','An active phone number','An active email address']},
  bn:{t:'Business name TIN',l:['Certificate of registration of the business name','Statement of particulars from URSB','Owner\u2019s National ID, or any two accepted IDs','An active phone number and email address']},
  co:{t:'Company TIN',l:['Certificate of incorporation','Company Form 7 or Form 20 showing the directors','TINs of the directors','Applicant\u2019s National ID or passport','An active phone number and email address']}
 };
 var cur='ind';
 function renderTin(){
   var d=TIN[cur];
-  document.getElementById('ctitle').textContent='Documents for '+d.t;
+  document.getElementById('ctitle').textContent=d.t;
   document.getElementById('clist').innerHTML=d.l.map(function(x){return '<li>'+x+'</li>';}).join('');
   var msg='Hello Apex Technologies, I want help with a '+d.t+'. I have these documents ready:\n- '+d.l.join('\n- ');
   document.getElementById('cwa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
   document.querySelectorAll('#seg button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.k===cur);});
 }
-document.getElementById('seg').addEventListener('click',function(e){
-  var b=e.target.closest('button'); if(!b) return; cur=b.dataset.k; renderTin();
-});
+document.getElementById('seg').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cur=b.dataset.k;renderTin();});
 renderTin();
 
-document.getElementById('reqForm').addEventListener('submit',function(e){
-  e.preventDefault();
-  var v=function(id){return document.getElementById(id).value.trim();};
-  var err=document.getElementById('err');
-  if(!v('name')||!v('phone')||!v('service')){err.textContent='Please enter your name, phone number and the service you need.';return;}
-  err.textContent='';
-  var msg='Hello Apex Technologies, I would like to request a service.\n\nName: '+v('name')+'\nPhone: '+v('phone')+(v('email')?'\nEmail: '+v('email'):'')+'\nService: '+v('service')+'\nDetails: '+(v('details')||'Not provided');
-  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');
-  document.getElementById('done').classList.add('show');
-  e.target.reset();
-});
-
+/* estimate */
 var ET=document.getElementById('etype'),ES=document.getElementById('esize');
 var BASE={'Website':1,'Mobile app':3,'Business system':3,'Branding and design':0};
 function renderEst(){
   var ex=[].slice.call(document.querySelectorAll('.est input[type=checkbox]:checked')).map(function(c){return c.value;});
   var score=BASE[ET.value]+parseInt(ES.value,10)+ex.length;
   var label=score<=2?'Small project':score<=4?'Medium project':'Large project';
-  var size=ES.options[ES.selectedIndex].text;
+  var items=['Type: '+ET.value,'Size: '+ES.options[ES.selectedIndex].text].concat(ex.length?['Extras: '+ex.join(', ')]:['No extras']);
   document.getElementById('escope').textContent=label;
-  var items=['Type: '+ET.value,'Size: '+size].concat(ex.length?['Extras: '+ex.join(', ')]:['No extras selected']);
-  document.getElementById('esum').innerHTML=items.map(function(x){return '<li style="padding:8px 0;border-top:1px solid var(--line);font-size:16px">'+x+'</li>';}).join('');
-  var msg='Hello Apex Technologies, I would like a quote.\n\n'+items.join('\n')+'\nLikely size: '+label;
-  document.getElementById('ewa').href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+  document.getElementById('esum').innerHTML=items.map(function(x){return '<li>'+x+'</li>';}).join('');
+  document.getElementById('ewa').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hello Apex Technologies, I would like a quote.\n\n'+items.join('\n')+'\nLikely size: '+label);
 }
 document.querySelector('.est').addEventListener('change',renderEst);
 renderEst();
+
+/* contact form */
+document.getElementById('reqForm').addEventListener('submit',function(e){
+  e.preventDefault();
+  var v=function(id){return document.getElementById(id).value.trim();};
+  var err=document.getElementById('err');
+  if(!v('name')||!v('phone')||!v('service')){err.textContent='Please add your name, phone number and the service you need.';return;}
+  err.textContent='';
+  var msg='Hello Apex Technologies, I would like to request a service.\n\nName: '+v('name')+'\nPhone: '+v('phone')+(v('email')?'\nEmail: '+v('email'):'')+'\nService: '+v('service')+'\nDetails: '+(v('details')||'Not provided');
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank','noopener');
+  document.getElementById('done').classList.add('show');
+  e.target.reset();
+});
 </script>
 </body>
 </html>
