@@ -1,7 +1,7 @@
 <?php
 return [
-  'client_id'     => 'PUT_YOUR_CLIENT_ID_HERE',
-  'client_secret' => 'PUT_YOUR_CLIENT_SECRET_HERE',
+  'client_id'     => 'uga_8jiktrwh049uv9leucn13',
+  'client_secret' => 'sk_live_%wLizBQdRjxL&LnwS^hEcL6^O@S9SSnFdcVdDornOBHTMzYS',
   'sender_id'     => 'UGATEXT', // change once your own Sender ID is approved
-  'password'      => 'CHOOSE_A_LONG_ADMIN_PASSWORD',
+  'password'      => '@Calvin55$$',
 ];
