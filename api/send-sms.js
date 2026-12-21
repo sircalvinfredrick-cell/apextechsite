@@ -4,8 +4,13 @@ module.exports = async (req, res) => {
   const say = (code, note) => res.status(code).json({ note });
   if (req.method !== 'POST') return say(405, 'Use POST.');
 
-  const { UGATEXT_CLIENT_ID: id, UGATEXT_CLIENT_SECRET: secret, SMS_ADMIN_PASSWORD: pass } = process.env;
-  if (!id || !secret || !pass) return say(500, 'Environment variables are missing in Vercel.');
+  // trim() removes stray spaces or line breaks picked up when pasting
+  const env = (name) => (process.env[name] || '').trim();
+  const id = env('UGATEXT_CLIENT_ID');
+  const secret = env('UGATEXT_CLIENT_SECRET');
+  const pass = env('SMS_ADMIN_PASSWORD');
+  const missing = ['UGATEXT_CLIENT_ID', 'UGATEXT_CLIENT_SECRET', 'SMS_ADMIN_PASSWORD'].filter((n) => !env(n));
+  if (missing.length) return say(500, 'Missing in Vercel: ' + missing.join(', '));
 
   const { password = '', numbers = '', message = '', batch = '' } = req.body || {};
   const hash = (s) => crypto.createHash('sha256').update(String(s)).digest();
