@@ -1,0 +1,33 @@
+<!doctype html>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Apex Bulk SMS</title>
+<style>body{font-family:sans-serif;max-width:32rem;margin:2rem auto;padding:0 1rem}input,textarea,button{width:100%;box-sizing:border-box;padding:.6rem;margin:.3rem 0 1rem}</style>
+<h1>Send bulk SMS</h1>
+<p id="note" role="status"></p>
+<form id="f">
+<label>Admin password<input type="password" name="password" required></label>
+<label>Numbers (up to 20, one per line)<textarea name="numbers" rows="6" required></textarea></label>
+<label>Message (160 characters = 1 SMS)<textarea name="message" rows="4" required></textarea></label>
+<button>Send</button>
+</form>
+<script>
+let batch = String(Date.now());
+f.onsubmit = async (e) => {
+  e.preventDefault();
+  const button = f.querySelector('button');
+  button.disabled = true;
+  note.textContent = 'Sending…';
+  try {
+    const r = await fetch('/api/send-sms', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ...Object.fromEntries(new FormData(f)), batch })
+    });
+    note.textContent = (await r.json()).note;
+    if (r.ok) batch = String(Date.now());
+  } catch {
+    note.textContent = 'No clear reply. Check your UgaText logs before sending again.';
+  }
+  button.disabled = false;
+};
+</script>
